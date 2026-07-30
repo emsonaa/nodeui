@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "composite": true,
+    "paths": {
+      "@nodeui/core": ["../core/src/index.ts"],
+      "@nodeui/theme": ["../theme/src/index.ts"]
+    }
+  },
+  "references": [
+    { "path": "../core" },
+    { "path": "../theme" }
+  ],
+  "include": ["src"]
+}

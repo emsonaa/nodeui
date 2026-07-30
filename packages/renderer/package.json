@@ -1,0 +1,29 @@
+{
+  "name": "@nodeui/renderer",
+  "version": "0.1.0",
+  "description": "NodeUI ANSI renderer — cell buffer, diff engine, layout, input handling",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./test": {
+      "import": "./dist/test-utils.js",
+      "types": "./dist/test-utils.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "tsc --project tsconfig.json --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nodeui/core": "workspace:*",
+    "yoga-layout": "^3.1.0"
+  },
+  "license": "MIT"
+}

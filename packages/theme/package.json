@@ -1,0 +1,24 @@
+{
+  "name": "@nodeui/theme",
+  "version": "0.1.0",
+  "description": "NodeUI theme system — token-based theming for terminal components",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "tsc --project tsconfig.json --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nodeui/core": "workspace:*"
+  },
+  "license": "MIT"
+}

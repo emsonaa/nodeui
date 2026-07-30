@@ -1,0 +1,20 @@
+{
+  "name": "@nodeui/example-dashboard",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.tsx",
+    "start": "node --loader ts-node/esm src/index.tsx"
+  },
+  "dependencies": {
+    "@nodeui/core": "workspace:*",
+    "@nodeui/components": "workspace:*",
+    "@nodeui/theme": "workspace:*",
+    "@nodeui/hooks": "workspace:*",
+    "@nodeui/renderer": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.15.6"
+  }
+}
